@@ -13,7 +13,7 @@ export default function Index() {
          resizeMode="cover" 
         />
         <Logo />
-        <View className="mt-auto mb-20 mx-6 w-[51%]">
+        <View className="mt-auto mb-8 mx-6 w-[51%]">
           <Text className="text-white text-5xl font-extrabold">Find Your Escape</Text>
           <Text className="text-[#676A67] py-2">Your Next Movie Adventure Starts Here</Text>
           <YellowBtn text="Get Started" route="/signup" />
